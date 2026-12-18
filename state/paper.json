@@ -3,7 +3,7 @@
     "version": 3,
     "strategyVersion": "trend-breakout-v0.3",
     "startedAt": 1785211200000,
-    "lastProcessedTime": 1797552000000,
+    "lastProcessedTime": 1797580800000,
     "cash": 102034.64390662032,
     "quantity": 0,
     "averageEntry": 0,
@@ -3577,6 +3577,14 @@
       {
         "time": 1797552000000,
         "equity": 102034.64390662032
+      },
+      {
+        "time": 1797566400000,
+        "equity": 102034.64390662032
+      },
+      {
+        "time": 1797580800000,
+        "equity": 102034.64390662032
       }
     ],
     "lastEvent": "触发 ATR 动态保护价"
@@ -3584,11 +3592,11 @@
   "runtime": {
     "status": "healthy",
     "mode": "cloud",
-    "lastRunAt": 1797569021247,
-    "lastRunDurationMs": 1053,
-    "nextRunAt": 1797581100000,
-    "latestPrice": 44743.2,
-    "latestCandleTime": 1797552000000,
+    "lastRunAt": 1797605292638,
+    "lastRunDurationMs": 1003,
+    "nextRunAt": 1797609900000,
+    "latestPrice": 44534.72,
+    "latestCandleTime": 1797580800000,
     "processedEvents": 14,
     "source": "GitHub Actions · Binance BTCUSDT",
     "error": null
