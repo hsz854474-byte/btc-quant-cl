@@ -3672,9 +3672,9 @@
   "runtime": {
     "status": "healthy",
     "mode": "cloud",
-    "lastRunAt": 1798403333070,
-    "lastRunDurationMs": 996,
-    "nextRunAt": 1798416300000,
+    "lastRunAt": 1798436130448,
+    "lastRunDurationMs": 1073,
+    "nextRunAt": 1798445100000,
     "latestPrice": 44814.72,
     "latestCandleTime": 1797868800000,
     "processedEvents": 14,
