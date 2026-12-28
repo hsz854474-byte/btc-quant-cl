@@ -3672,9 +3672,9 @@
   "runtime": {
     "status": "healthy",
     "mode": "cloud",
-    "lastRunAt": 1798436130448,
-    "lastRunDurationMs": 1073,
-    "nextRunAt": 1798445100000,
+    "lastRunAt": 1798483601912,
+    "lastRunDurationMs": 660,
+    "nextRunAt": 1798488300000,
     "latestPrice": 44814.72,
     "latestCandleTime": 1797868800000,
     "processedEvents": 14,
@@ -3682,12 +3682,12 @@
     "error": null
   },
   "weekly": {
-    "returnPct": 0,
-    "startEquity": 102034.64390662032,
+    "returnPct": 2.034643906620315,
+    "startEquity": 100000,
     "endEquity": 102034.64390662032,
     "tradeCount": 0,
     "realizedPnl": 0,
-    "status": "本周风险受控，继续观察"
+    "status": "记录期刚开始，等待更多4小时K线"
   },
   "strategyVersion": "trend-breakout-v0.3",
   "strategy": {
